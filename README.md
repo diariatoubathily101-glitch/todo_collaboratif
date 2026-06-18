@@ -1,17 +1,33 @@
 # todo_collaboratif
+# Todo Collaboratif
 
-A new Flutter project.
+Application de gestion des tâches développée avec Flutter, Spring Boot et MySQL.
 
-## Getting Started
+## Fonctionnalités
 
-This project is a starting point for a Flutter application.
+- Ajouter une tâche
+- Modifier une tâche
+- Supprimer une tâche
+- Marquer une tâche comme terminée
+- Afficher les détails d'une tâche
+- Choisir une date limite avec calendrier
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies utilisées
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Frontend
+- Flutter
+- Provider
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Backend
+- Spring Boot
+- Spring Data JPA
+
+### Base de données
+- MySQL
+
+## Lancement du projet
+
+### Backend
+
+```bash
+mvn spring-boot:run
